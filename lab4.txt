@@ -1,0 +1,13 @@
+TaskFlow attachment sample
+
+Incident: Monitoring queue review
+Priority: High
+Owner: Operations coordinator
+
+Checklist:
+- Review recent status endpoint metrics
+- Check request duration logs
+- Verify attachment upload route
+- Confirm log files are written to disk
+
+This file is used as a valid text/plain attachment for TaskFlow lab 4.

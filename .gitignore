@@ -5,3 +5,5 @@ dist/
 coverage/
 *.log
 pnpm-debug.log*
+logs/
+uploads/

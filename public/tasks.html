@@ -75,10 +75,10 @@
                 <article class="task-card">
                   <span class="tag tag-${item.priority.toLowerCase()}">${item.priority}</span>
                   <h3>${item.title}</h3>
-                  <p>Завдання в системі TaskFlow з подальшою підтримкою ролей, коментарів і вкладень.</p>
+                  <p>Завдання в системі TaskFlow з фіксацією статусу, групи та виконавця.</p>
                   <div class="meta-row">
                     <span>Status: ${item.status}</span>
-                    <span>Assignee: ${item.assignee}</span>
+                    <span>Assignee: ${item.assignee?.name ?? "Unknown"}</span>
                   </div>
                 </article>
               `

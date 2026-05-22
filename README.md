@@ -4,6 +4,8 @@
 
 ```bash
 pnpm install
+pnpm db:up
+pnpm db:seed
 pnpm dev
 ```
 
@@ -11,4 +13,10 @@ pnpm dev
 
 ```bash
 pnpm start
+```
+
+## Raw SQL Demo
+
+```bash
+pnpm db:sql-demo
 ```
