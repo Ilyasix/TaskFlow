@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TaskFlow</title>
+    <meta
+      name="description"
+      content="TaskFlow is a responsive task and request management web application."
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-row">
+        <a class="brand" href="/">
+          <span class="brand-mark">TF</span>
+          <span class="brand-text">TaskFlow</span>
+        </a>
+
+        <button
+          id="menu-toggle"
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Відкрити меню"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav id="site-nav" class="site-nav">
+          <a href="/">Головна</a>
+          <a href="/tasks.html">Завдання</a>
+          <a href="/create.html">Створення</a>
+          <a href="/board.html">Дошка</a>
+          <a href="/about.html">Про сервіс</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Простий порядок для задач і заявок</p>
+            <h1>Керування задачами без хаосу, втрат і розмитих статусів</h1>
+            <p class="hero-text">
+              TaskFlow допомагає створювати, відстежувати та структурувати завдання в
+              одному просторі, щоб команда краще бачила пріоритети, статуси та
+              відповідальних без зайвого хаосу.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-solid" href="/tasks.html">Переглянути завдання</a>
+              <a class="button button-light" href="/api/tasks">Переглянути список задач</a>
+            </div>
+          </div>
+
+          <aside class="hero-card">
+            <h2>Базові можливості</h2>
+            <ul class="feature-list">
+              <li>Список задач і заявок</li>
+              <li>Статуси та пріоритети</li>
+              <li>Користувачі та виконавці</li>
+              <li>Основа для ролей admin/user</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-kicker">Предметна область</p>
+            <h2>Що вирішує TaskFlow</h2>
+          </div>
+          <div class="info-grid">
+            <article class="info-card">
+              <h3>Проблема</h3>
+              <p>
+                Завдання й заявки часто губляться в чатах і нотатках, а статус роботи
+                лишається незрозумілим для команди.
+              </p>
+            </article>
+            <article class="info-card">
+              <h3>Рішення</h3>
+              <p>
+                TaskFlow централізує список задач, фіксує відповідального, статус і
+                пріоритет і відповідального, щоб робочий процес був прозорим і передбачуваним.
+              </p>
+            </article>
+            <article class="info-card">
+              <h3>Користувачі</h3>
+              <p>
+                У системі передбачені guest, user та admin, щоб у наступних роботах
+                реалізувати розмежування доступу й контроль дій.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-kicker">Стан задач</p>
+            <h2>Приклад карток у системі</h2>
+          </div>
+          <div class="task-grid">
+            <article class="task-card">
+              <span class="tag tag-high">High</span>
+              <h3>Prepare Node.js lab notes</h3>
+              <p>Підготовка базових нотаток і структури для запуску нового етапу роботи.</p>
+              <div class="meta-row">
+                <span>Status: Open</span>
+                <span>Assignee: Ilias</span>
+              </div>
+            </article>
+            <article class="task-card">
+              <span class="tag tag-medium">Medium</span>
+              <h3>Create ER diagram for TaskFlow</h3>
+              <p>Підготовка моделі даних для наступного етапу реалізації застосунку.</p>
+              <div class="meta-row">
+                <span>Status: In Progress</span>
+                <span>Assignee: Team Lead</span>
+              </div>
+            </article>
+            <article class="task-card">
+              <span class="tag tag-low">Low</span>
+              <h3>Review responsive layout</h3>
+              <p>Перевірка адаптивності сторінок для desktop, tablet і mobile.</p>
+              <div class="meta-row">
+                <span>Status: Done</span>
+                <span>Assignee: Frontend Reviewer</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-kicker">Сутності</p>
+            <h2>Основа майбутньої системи</h2>
+          </div>
+          <div class="pill-grid">
+            <div class="pill-card">Users</div>
+            <div class="pill-card">Roles</div>
+            <div class="pill-card">Tasks</div>
+            <div class="pill-card">Statuses</div>
+            <div class="pill-card">Comments</div>
+            <div class="pill-card">Attachments</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-dark">
+        <div class="container">
+          <div class="section-heading light">
+            <p class="section-kicker">Сценарій роботи</p>
+            <h2>Базовий use-case для TaskFlow</h2>
+          </div>
+          <div class="timeline">
+            <article class="timeline-item">
+              <span class="timeline-step">1</span>
+              <div>
+                <h3>Користувач створює задачу</h3>
+                <p>У задачі фіксуються назва, опис, пріоритет, статус і відповідальний.</p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <span class="timeline-step">2</span>
+              <div>
+                <h3>Команда змінює статус</h3>
+                <p>Заявка переходить між Open, In Progress та Done відповідно до процесу.</p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <span class="timeline-step">3</span>
+              <div>
+                <h3>Адміністратор контролює виконання</h3>
+                <p>Далі систему можна розширити ролями, коментарями, вкладеннями та історією змін.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <div>
+          <h2>TaskFlow</h2>
+          <p>Сервіс для прозорого керування задачами, статусами та відповідальними.</p>
+        </div>
+        <div class="footer-links">
+          <a href="/">Головна</a>
+          <a href="/tasks.html">Завдання</a>
+          <a href="/api/health">API Health</a>
+          <a href="/about.html">Про сервіс</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+  </html>

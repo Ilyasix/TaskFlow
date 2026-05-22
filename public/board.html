@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TaskFlow | Дошка</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-row">
+        <a class="brand" href="/">
+          <span class="brand-mark">TF</span>
+          <span class="brand-text">TaskFlow</span>
+        </a>
+        <button
+          id="menu-toggle"
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Відкрити меню"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav id="site-nav" class="site-nav">
+          <a href="/">Головна</a>
+          <a href="/tasks.html">Завдання</a>
+          <a href="/create.html">Створення</a>
+          <a href="/board.html">Дошка</a>
+          <a href="/about.html">Про сервіс</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <section class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-kicker">Kanban</p>
+            <h1 class="page-title">Оглядова дошка задач</h1>
+            <p class="page-lead">
+              Візуальна сторінка для демонстрації статусів `Open`, `In Progress` і `Done`.
+            </p>
+          </div>
+          <div class="board-grid">
+            <article class="board-column">
+              <h2>Open</h2>
+              <div class="board-card">Prepare Node.js lab notes</div>
+            </article>
+            <article class="board-column">
+              <h2>In Progress</h2>
+              <div class="board-card">Create ER diagram for TaskFlow</div>
+            </article>
+            <article class="board-column">
+              <h2>Done</h2>
+              <div class="board-card">Review responsive layout</div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <div>
+          <h2>TaskFlow</h2>
+          <p>Сторінка дошки задач як частина сценарію користування системою.</p>
+        </div>
+        <div class="footer-links">
+          <a href="/">Головна</a>
+          <a href="/tasks.html">Завдання</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+  </html>
